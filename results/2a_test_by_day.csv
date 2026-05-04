@@ -1,0 +1,9 @@
+region,test,statistic,p_value,significant
+francecentral,Kruskal-Wallis,29.18039978717375,5.623584468733297e-05,Sí
+germanywestcentral,Kruskal-Wallis,7.452650834641083,0.2810049051756902,No
+italynorth,Kruskal-Wallis,26.319223320811847,0.00019412733520758353,Sí
+polandcentral,Kruskal-Wallis,37.025467161534394,1.7408739972105056e-06,Sí
+spaincentral,Kruskal-Wallis,27.866391726715342,9.956543616674823e-05,Sí
+swedencentral,Kruskal-Wallis,21.48118771775501,0.0015028263257087912,Sí
+switzerlandnorth,Kruskal-Wallis,17.95268407140916,0.006351534225179161,Sí
+uksouth,Kruskal-Wallis,16.099043087370372,0.013232121357699978,Sí
